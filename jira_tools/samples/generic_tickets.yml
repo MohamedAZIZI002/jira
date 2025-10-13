@@ -1,0 +1,27 @@
+issues:
+  - title: Monitoring - JiraWebHook - Alertes continuelles
+    ignore: true
+    epic: OCC-975
+    labels:
+      - mco
+#    status: READY FOR DEV
+    description: |
+      Jira a été indisponible pendant 20 minutes, puis n'a plus eu de problemes
+      Cette alerte a baguoté pendant plusieurs heures apres l'indisponibilité
+
+  - title: Monitoring - Quotas Azure - Filtré la souscription PFCLient
+    ignore: true
+    epic: OCC-866
+    labels:
+      - mco
+    status: READY FOR DEV
+    description: |
+      Filtrer dans la query Grafana la souscription PFClient (on veut garder les données dans le log analytics)
+      Pour qu'il n'y ait pas d'alertes
+
+  # - title: Migration GitLab - Monitoring
+  #   epic: OCC-1155
+  #   status: READY FOR DEV
+  #   description: |
+  #     Identifier dans le Monitoring les liens vers bitbucket et dependances vers bitbucket, établir une stratégie de remplacement en atelier.
+

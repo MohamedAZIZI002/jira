@@ -1,0 +1,42 @@
+issues:
+
+  - title: Migration GitLab - Script de MergeRequests
+    epic: OCC-1155
+    status: READY FOR DEV
+    description: |
+      Préparer et ajouter dans vpod_core les script :
+      - gitlab_credentials.sh sur la base de bitbucket_credentials.sh
+      - gitlab_merge_request.sh sur la base de bitbucket_pull_request.sh
+      - gitlab_merge_request_branch.sh sur la base de bitbucket_pull_request_branch.sh
+
+
+  - title: Migration GitLab - Migration SelfService SELFSERVICENAME
+    epic: OCC-1155
+    status: READY FOR DEV
+    description: |
+      Préparer mais ne pas merger la PR permettant de migrer sur GitLAB le SelfService :
+      SELFSERVICENAME
+      Rechercher les references à :
+      - bitbucket_credentials.sh
+      - bitbucket_pull_request.sh
+      - bitbucket_pull_request_branch.sh
+      et les remplacer par :
+      - gitlab_credentials.sh
+      - gitlab_merge_request.sh
+      - gitlab_merge_request_branch.sh
+    templates:
+      - SELFSERVICENAME: add_api_pack
+      - SELFSERVICENAME: add_flexible_subnet
+      - SELFSERVICENAME: add_rbac_automation_managed_identity
+      - SELFSERVICENAME: add_storage_data_contributor
+      - SELFSERVICENAME: add_tenant_env
+      - SELFSERVICENAME: add_tenant_subnet
+      - SELFSERVICENAME: change_label
+      - SELFSERVICENAME: delete_tenant
+      - SELFSERVICENAME: delete_tenant_env
+      - SELFSERVICENAME: migration_gcp_fw
+      - SELFSERVICENAME: onecaas_sql_customer
+      - SELFSERVICENAME: renew_appregistration
+      - SELFSERVICENAME: renew_vpodapi_token
+      - SELFSERVICENAME: vpc_connector
+      - SELFSERVICENAME: whitelist_b2b

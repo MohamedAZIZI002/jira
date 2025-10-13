@@ -1,0 +1,23 @@
+issues:
+  - title: Migration GitLab - Etude
+    epic: OCC-1155
+    status: READY FOR DEV
+    description: |
+      Faire une premiere analyse de tous les impacts Organiser les ateliers
+      Creer les premiers ticket Jira
+
+  - title: Migration GitLab - Deployment Dockers
+    epic: OCC-1155
+    status: READY FOR DEV
+    description: |
+      Scripts a livrer :
+        clonegitlab.sh
+        fastclonegitlab.sh
+      Dans la derniere version de l'image JenkinsVpod2004
+
+  - title: Migration GitLab - Monitoring
+    epic: OCC-1155
+    status: READY FOR DEV
+    description: |
+      Identifier dans le Monitoring les liens vers bitbucket et dependances vers bitbucket, établir une stratégie de remplacement en atelier.
+

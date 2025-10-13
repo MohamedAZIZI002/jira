@@ -1,0 +1,17 @@
+# YML pour update_issues.py
+
+issues:
+  - OCC-1118
+  - OCC-1119
+  - OCC-1120
+  - OCC-1121
+  - OCC-1123
+  - OCC-1124
+  - OCC-1125
+  - OCC-1126
+  - OCC-1127
+  - OCC-1128
+  - OCC-1122
+  - OCC-1116
+  - OCC-1117
+epic: OCC-1147

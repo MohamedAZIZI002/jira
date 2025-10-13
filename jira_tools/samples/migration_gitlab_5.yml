@@ -1,0 +1,75 @@
+issues:
+
+  - title: Migration Gitlab - Repo REPONAME
+    epic: OCC-1155
+    status: READY FOR DEV
+    description: |
+      Identifier les processus automatisés poussant du code sur le repo : REPONAME
+        - SelfServices
+        - APIS GITOPS
+        - Pipeline GCP
+        - References autres
+
+      Lorsque les dépendances identifiées
+      sont faites (PR Ready To merge)
+      Mettre en lecture seule le Repo bitbucket REPONAME
+      Merger les différentes PR des dépendances
+      Modifier le pipeline de Sync pour passer en source GitLab
+      Observer attentivement les prochains traitement.
+
+    templates:
+      - REPONAME: adazure
+      - REPONAME: api_core
+      - REPONAME: appgw_api
+      - REPONAME: autorenew_secrets
+      - REPONAME: azure_gouv_fr
+      - REPONAME: certificates
+      - REPONAME: cloudfunctions
+      - REPONAME: cloud_inventory
+      - REPONAME: common_ansible
+      - REPONAME: demo_templating
+      - REPONAME: demo_vpod_azure
+      - REPONAME: demo_vpod_google
+      - REPONAME: deployment_dockers
+      - REPONAME: devops_env
+      - REPONAME: event_manager_azure
+      - REPONAME: fw_api
+      - REPONAME: gcp_fw_api
+      - REPONAME: gsuite_api
+      - REPONAME: jenkins_as_code
+      - REPONAME: jenkins_slave
+      - REPONAME: jira_hub
+      - REPONAME: monitoring-bootstrap
+      - REPONAME: monitoring_paas
+      - REPONAME: Mytenant
+      - REPONAME: netbox-tenants
+      - REPONAME: onecloud_release
+      - REPONAME: onecloud_static
+      - REPONAME: oraclecloudidentity
+      - REPONAME: panapi
+      - REPONAME: panapi_test
+      - REPONAME: panos_exporter
+      - REPONAME: pan_sync
+      - REPONAME: pr_to_jira
+      - REPONAME: rapixy
+      - REPONAME: service_api
+      - REPONAME: service_appgw
+      - REPONAME: service_bounce
+      - REPONAME: service_dns
+      - REPONAME: service_fw
+      - REPONAME: service_gameday
+      - REPONAME: service_palo
+      - REPONAME: service_rpxy
+      - REPONAME: tufin_sync
+      - REPONAME: vpod
+      - REPONAME: vpod_apis
+      - REPONAME: vpod_appgw
+      - REPONAME: vpod_bounce
+      - REPONAME: vpod_core
+      - REPONAME: vpod_dns
+      - REPONAME: vpod_fw
+      - REPONAME: vpod_nat_query
+      - REPONAME: vpod_panapi
+      - REPONAME: vpod_selfservice_query
+      - REPONAME: vpod_tenant_query
+      - REPONAME: vpod_tufin

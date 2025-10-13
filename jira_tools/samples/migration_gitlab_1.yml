@@ -1,0 +1,33 @@
+issues:
+
+  - title: OneCloudCore - Migration Gitlab
+    local_id: EPIC
+    type: epic
+    description: |
+      Migration du fonctionnement de OneCloud Core vers Gitlab
+      Cela implique :
+        - Les Repo
+        - Les SelfService
+        - Les Pipelines
+        - Les APIs GITOPS
+
+  - title: Migration Repos vPOD_Core - Etude
+    epic: LOCAL-EPIC
+    status: READY FOR DEV
+    description: |
+      Identifier les processus automatisés poussant du code sur vPOD-CORE :
+        - SelfServices
+        - APIS GITOPS
+        - Pipeline GCP
+
+  - title: Migration Repos vPOD_Core - Migration
+    epic: LOCAL-EPIC
+    status: READY FOR DEV
+    description: |
+      Lorsque les dépendances identifiés dans le ticket "Migration Repos vPOD_Core - Etude"
+      sont faites (PR Ready To merge)
+      Mettre en lecture seule le Repo bitbucket
+      Merger les différentes PR des dépendances
+      Modifier le pipeline de Sync pour passer en source GitLab
+      Observer attentivement les prochains traitement.
+

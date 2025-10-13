@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "jira-tools"
+version = "0.1.0"
+description = "set of tools to interact with jira"
+authors = ["Matthieu Tudury <matthieu_tudury@carrefour.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{include = "jira_tools"}]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+atlassian-python-api = "^3.39.0"
+PyYAML = "6.0.1"
+psycopg2-binary = "^2.9"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+

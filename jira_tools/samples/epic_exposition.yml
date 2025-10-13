@@ -1,0 +1,20 @@
+issues:
+
+  - title: Service d'exposition Internet autre que HTTPS sur les vPOD
+    local_id: EPICEXPO
+    type: epic
+    description: |
+      Migration du fonctionnement de OneCloud Core vers Gitlab
+
+  - title: Exposition Internet non HTTPS - Etude GCP
+    epic: LOCAL-EPICEXPO
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Identifier les solutions le plus PAAS possible pour exposer des services autre que HTTPS sur GCP
+
+  - title: Exposition Internet non HTTPS - Etude Azure
+    epic: LOCAL-EPICEXPO
+    status: READY FOR DEV
+    description: |
+      Identifier les solutions le plus PAAS possible pour exposer des services autres que HTTPS sur Azure.

@@ -1,0 +1,8 @@
+issues:
+
+  - title: Augmenter nos possibilité de sortie sur internet sur GCP
+    local_id: EPICEXPO
+    type: epic
+    description: |
+      Plus d'ips mais comment ?
+

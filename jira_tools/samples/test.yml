@@ -1,0 +1,9 @@
+issues:
+
+  - title: Onboarding - Suivi et maintient Doc Onboarding
+    epic: OCC-1147
+    status: READY FOR DEV
+    description: |
+      Maintenir la documentation et modifier les élements qui ne sont plus d'actualité
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/document/d/1kSWhQ1JbiiCGLu1YpjtjtMm5crcSJf6uf73FCt7CVbw/edit

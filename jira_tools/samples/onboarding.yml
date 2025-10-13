@@ -1,0 +1,145 @@
+issues:
+
+  - title: "ONBOARDING - {{assignee_ldap}}"
+    type: epic
+    local_id: EPICONBOARDING
+    description: Ticket regroupant les taches d'onboarding
+
+  - title: Onboarding - Suivi et maintient Doc Onboarding
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Maintenir la documentation et modifier les élements qui ne sont plus d'actualité
+
+      Donner du contexte, mais ne pas prémacher le boulot : On souhaite que la personne qui fasse le onboarding reflechisse et comprenne ce qu'elle fait.
+
+      Google Slides : https://console.cloud.google.com/home/dashboard
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: GCP - Onboarding - Demande de tenant demotc
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Faire la demande de création de tenant GCP
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: GCP - Onboarding - creation Infra
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Déployer l'infrastructure
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: GCP - Onboarding - Ouvrir les flux
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Ouvrir les flux
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: GCP - Onboarding - Déployer le middleware
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Déployer le middleWare
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: GCP - Onboarding - Exposer l'application sur le ReversProxy
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Gerer le DNS si besoin
+      Exposer l'application sur le Reverse Proxy
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: GCP - Onboarding - Supprimer le tenant
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Déployer le middleWare
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+
+
+  - title: Azure - Onboarding - Demande de tenant demotc
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Faire la demande de création de tenant Azure
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: Azure - Onboarding - creation Infra
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Déployer l'infrastructure
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: Azure - Onboarding - Ouvrir les flux
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Ouvrir les flux
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: Azure - Onboarding - Déployer le middleware
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Déployer le middleWare
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: Azure - Onboarding - Exposer l'application sur le ReversProxy
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Gerer le DNS si besoin
+      Exposer l'application sur le Reverse Proxy
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: Azure - Onboarding - Supprimer le tenant
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Déployer le middleWare
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10
+
+  - title: Onboarding - Préparation environnement de developement
+    epic: LOCAL-EPICONBOARDING
+    status: READY FOR DEV
+    typology: build
+    description: |
+      Préparer son environnement de developpement :
+      VSCode comme IDE recommandé
+      Docker
+      image docker jenkins-vpod
+      depdock.sh
+      Fichiers de configuration SSH pour acces au serveur (voir repo devops_env)
+
+      voir le document d'onboarding pour le détail : https://docs.google.com/presentation/d/1_PEr3BBTTgxeM4QBcc7MeTAqf52_pHt_duRgiQsDeLo/edit#slide=id.g2bd1abc9e3c_1_10

@@ -1,0 +1,38 @@
+issues:
+
+  - title: Break Glass Account
+    local_id: EPICRESCUE
+    type: epic
+    description: |
+      Creer et Gérer l'acces au Services du CloudProvider en cas d'indisponibilité du SSO (Acces Rescue : Break Glass Account)
+
+  - title: Creer une stratégie de Break Glass Account sur Azure
+    labels: [archi]
+    epic: LOCAL-EPICRESCUE
+    description: |
+      Documenter et industrialiser les actions deja entreprises sur le Cloud Provider Azure (Break Glass Account sur c4rescue.onmicrosoft.com)
+
+  - title: Mettre en place de l'alerting sur l'usage des Break Glass Account sur Azure
+    labels: [archi]
+    epic: LOCAL-EPICRESCUE
+    description: |
+      Mettre en place du monitoring sur l'utilisation des Comptes Rescue sur Azure AD (Entra ID)
+
+  - title: Creer une stratégie de Break Glass Account sur GCP
+    labels: [archi]
+    epic: LOCAL-EPICRESCUE
+    description: |
+      Suivre les actions et documenter les actions pour la gestion du Break Glass Account sur GCP
+
+  - title: Mettre en place de l'alerting sur l'usage des Break Glass Account sur GCP
+    labels: [archi]
+    epic: LOCAL-EPICRESCUE
+    description: |
+      Mettre en place du monitoring sur l'utilisation des Comptes Rescue sur GCP
+
+  - title: Plannifier dans l'agenda les Tests de bon fonctionnement des Break Glass Account GCP/Azure
+    labels: [archi]
+    epic: LOCAL-EPICRESCUE
+    description: |
+      Organisation, MCO : Vérifier que les break Glass sont toujours fonctionnels et s'assurer que la procédure de test est écrite.
+

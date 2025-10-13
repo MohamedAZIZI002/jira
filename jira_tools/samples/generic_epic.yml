@@ -1,0 +1,8 @@
+issues:
+
+  - title: "[Accompagnement] Cadrage d'architecture Q3"
+    local_id: EPIC
+    type: epic
+    description: |
+      Accompagner les equipes a intégrer leur application dans l'écosysteme Carrefour,
+      En particulier dans les environnements Cloud.

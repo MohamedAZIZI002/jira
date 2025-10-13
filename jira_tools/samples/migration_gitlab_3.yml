@@ -1,0 +1,27 @@
+issues:
+
+  - title: Migration GitLab - API Core
+    epic: OCC-1155
+    status: READY FOR DEV
+    description: |
+      Dans le core des API
+      Remplacer dans la gestion des transactions la librairie atlassian bitbucket par la librairie GitLab
+      Remplacer la suppression et la création de PR par les fonctionalités équivalentes.
+
+  - title: Migration GitLab - Migration API APINAME
+    epic: OCC-1155
+    status: READY FOR DEV
+    description: |
+      Préparer et releaser sur l'api APINAME
+      l'upgrade de l'api core pour prendre en compte les repo git associés (pour les api flask)
+      Les Pipeline de Merge et deploiement si necessaire
+      La librairie directement de le cas de pr_to_jira et jira_hub
+    templates:
+      - APINAME: fw_api
+      - APINAME: appgw_api
+      - APINAME: panapi
+      - APINAME: pan_sync
+      - APINAME: tufin_sync
+      - APINAME: gcp_fw_api
+      - APINAME: jira_hub
+      - APINAME: pr_to_jira
