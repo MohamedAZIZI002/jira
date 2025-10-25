@@ -29,4 +29,25 @@ class JiraClient:
 
 
 
-commonfields = { "creator", "labels", "created", "updated", "assignee", "customfield_10225", "customfield_10005", "customfield_22516", "issuetype", "priority", "reporter", "resolution", "resolutiondate", "status", "summary", "key" }
+commonfields = {
+    "creator",
+    "labels",
+    "created",
+    "updated",
+    "assignee",
+    "customfield_10225",
+    "customfield_10005",
+    "customfield_22516",
+    "customfield_28700",
+    "customfield_28701",
+    "customfield_28702",
+    "customfield_28703",
+    "issuetype",
+    "priority",
+    "reporter",
+    "resolution",
+    "resolutiondate",
+    "status",
+    "summary",
+    "key",
+}
