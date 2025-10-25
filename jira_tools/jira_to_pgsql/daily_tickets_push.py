@@ -66,6 +66,10 @@ curseur.execute(f"""
         resolutiondate timestamp,
         issuetype VARCHAR(50),
         status VARCHAR(50),
+        ttr VARCHAR(50),
+        tto VARCHAR(50),
+        cycle_time VARCHAR(50),
+        lead_time VARCHAR(50),
         data JSONB
     )
 """)
@@ -80,12 +84,28 @@ for ticket in issues:
     status = ticket["fields"]["status"]["name"]
     resolutiondate = ticket["fields"]["resolutiondate"]
     issuetype = ticket["fields"]["issuetype"]["name"]
+    tto = ticket["fields"].get("customfield_28701", None)
+    lead_time = ticket["fields"].get("customfield_28702", None)
+    cycle_time = ticket["fields"].get("customfield_28703", None)
+    ttr = ticket["fields"].get("customfield_28700", None)
 
     #ajout du ticket a la base
     curseur.execute(f"""
-        INSERT INTO {table} (key, created, updated, resolutiondate, issuetype, status, data)
-        VALUES (%s,%s,%s,%s,%s,%s,%s)
-    """, (key, created, updated, resolutiondate, issuetype, status, json.dumps(ticket),))
+        INSERT INTO {table} (key, created, updated, resolutiondate, issuetype, status, ttr, tto, cycle_time, lead_time, data)
+        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+    """, (
+        key,
+        created,
+        updated,
+        resolutiondate,
+        issuetype,
+        status,
+        ttr,
+        tto,
+        cycle_time,
+        lead_time,
+        json.dumps(ticket),
+    ))
 
 
 #on ferme la connexion
